@@ -1,0 +1,31 @@
+# Local secrets & configs
+.env
+.env.*
+js/config.local.js
+
+# Git & IDE
+.git
+.gitignore
+.vscode
+node_modules
+
+# Unrelated large decks, papers, and non-Vercel backends
+dtm
+dtm_extracted
+shiv_prakash_research_paper
+python_backend
+java-analytics-api
+syncfusion-backend
+
+# Local helper scripts, tests, and docs
+*.py
+*.docx
+*.md
+test*
+Saktiman*
+app_project_report.html
+research_paper.html
+generate_paper.js
+html_docx_source.js
+read_images.js
+large_test.txt

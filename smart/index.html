@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AI-Driven Smart-text-format</title>
+    <meta name="description" content="AI subject presentation for the Smart-text-format Web Application.">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .justified-text {
+            text-align: justify;
+            text-justify: inter-word;
+            line-height: 1.6;
+            margin: 0 auto 30px auto;
+            max-width: 800px;
+            color: rgba(255, 255, 255, 0.85);
+            font-size: clamp(14px, 1.8vw, 22px);
+        }
+        .app-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        .app-item {
+            flex: 1 1 calc(50% - 20px);
+            min-width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-bar" id="progress-bar"></div>
+    <button class="nav-arrow nav-prev" id="nav-prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+    <button class="nav-arrow nav-next" id="nav-next" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"></polyline></svg></button>
+    <div class="slide-counter" id="slide-counter">1 / 11</div>
+    <div class="slide-dots" id="slide-dots"></div>
+    <button class="fullscreen-btn" id="fullscreen-btn" aria-label="Toggle fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3" /></svg></button>
+
+    <!-- ======================== SLIDE 1 ======================== -->
+    <section class="slide active" id="slide-1" role="region" aria-label="Title Slide">
+        <div class="slide-bg title-bg">
+            <canvas id="particles-canvas"></canvas>
+        </div>
+        <div class="slide-content title-slide">
+            <div class="animate-in" style="--delay: 0">
+                <div class="perma-badge">Applied Artificial Intelligence</div>
+            </div>
+            <h1 class="animate-in hero-title" style="--delay: 1">
+                <span style="font-size: 0.5em; color: var(--pink); border: 1px solid var(--pink); padding: 4px 12px; border-radius: 20px; vertical-align: middle; margin-bottom: 20px; display: inline-block; box-shadow: 0 0 15px rgba(255,55,95,0.4);">LLM-Powered</span><br>
+                Smart-text-<br><span class="gradient-text-hero">format</span>
+            </h1>
+            <p class="animate-in subtitle" style="--delay: 2">Structuring Unstructured Data using Generative AI</p>
+            <div class="animate-in meta-row" style="--delay: 3">
+                <span class="tag">Zero-Shot Parsing</span>
+                <span class="divider">·</span>
+                <span>Deterministic JSON</span>
+                <span class="divider">·</span>
+                <span>Gemini API</span>
+            </div>
+            <div class="animate-in credits-block" style="--delay: 4">
+                <div class="credits-row">
+                    <div class="credit-item">
+                        <span class="credit-name">Vinay pratap singh</span>
+                        <span class="credit-id">RA2411003030360</span>
+                    </div>
+                    <div class="credit-item">
+                        <span class="credit-name">Naman Sharma</span>
+                        <span class="credit-id">RA2411003030309</span>
+                    </div>
+                    <div class="credit-item">
+                        <span class="credit-name">Raghav Bansal</span>
+                        <span class="credit-id">RA2411003030346</span>
+                    </div>
+                    <div class="credit-item">
+                        <span class="credit-name">Aniket Sharma</span>
+                        <span class="credit-id">RA2411003030350</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SLIDE 2 ======================== -->
+    <section class="slide" id="slide-2" role="region" aria-label="The NLP Problem">
+        <div class="slide-bg bg-subtle-geo"></div>
+        <div class="slide-content" style="text-align: center;">
+            <p class="animate-in section-label" style="--delay: 0">The Core NLP Problem</p>
+            <h2 class="animate-in slide-heading" style="--delay: 1">Structuring the <span class="gradient-text-warm">Unstructured</span></h2>
+            
+            <p class="animate-in slide-body" style="--delay: 2" style="max-width: 800px; margin: 0 auto 40px auto; color: rgba(255,255,255,0.7);">
+                In data processing, dealing with raw strings is notoriously difficult. Working with raw text presents two major bottlenecks:
+            </p>
+
+            <div class="two-problems-grid animate-in" style="--delay: 3">
+                <div class="guide-card glass-card problem-card">
+                    <div class="problem-icon" style="font-size: 50px; margin-bottom: 20px;">📜</div>
+                    <h3 style="font-size: 24px; margin-bottom: 15px; color: var(--gold);">Semantic Intent</h3>
+                    <p style="font-size: 16px; line-height: 1.6; text-align: left; color: rgba(255,255,255,0.85);">
+                        Computers don't inherently know if a line of text is a `Heading`, a `Bullet Point`, or a normal `Paragraph`. Understanding the <i>intent</i> requires reading the context.
+                    </p>
+                </div>
+                
+                <div class="guide-card glass-card problem-card">
+                    <div class="problem-icon" style="font-size: 50px; margin-bottom: 20px;">⚠️</div>
+                    <h3 style="font-size: 24px; margin-bottom: 15px; color: var(--rose);">OCR Artifacts</h3>
+                    <p style="font-size: 16px; line-height: 1.6; text-align: left; color: rgba(255,255,255,0.85);">
+                        Extracting data from PDFs or images injects severe noise: random line breaks overriding sentences, or floating strings like `[Page 24]` mixed into raw strings.
+                    </p>
+                </div>
+            </div>
+
+            <style>
+                #slide-2 .two-problems-grid {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 30px;
+                    max-width: 900px;
+                    margin: 0 auto;
+                }
+                #slide-2 .problem-card {
+                    padding: 40px 30px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    border: 1px solid rgba(255, 55, 95, 0.25);
+                    background: rgba(255, 107, 138, 0.05); 
+                    transition: transform 0.3s ease, background 0.3s ease;
+                }
+            </style>
+        </div>
+    </section>
+
+    <!-- ======================== SLIDE 3 ======================== -->
+    <section class="slide" id="slide-3" role="region" aria-label="Solution Strategy">
+        <div class="slide-bg bg-electric"></div>
+        <div class="slide-content perma-slide">
+            <div class="perma-content" style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <p class="animate-in section-label" style="--delay: 0;">Our Solution Strategy</p>
+                <h2 class="animate-in slide-heading" style="--delay: 1">Why Not <span class="gradient-text-electric">RegEx?</span></h2>
+                <p class="animate-in slide-body" style="--delay: 2">
+                    Traditional code relies on Regular Expressions (RegEx) to find patterns. However, language is too highly varied and complex. RegEx breaks easily on edge cases.
+                </p>
+                <div class="emotions-grid animate-in" style="--delay: 3" style="justify-content: center;">
+                    <span class="emotion-chip" style="background: rgba(255,55,95,0.2);">❌ Hardcoded Rules Fail</span>
+                    <span class="emotion-chip" style="background: rgba(48,209,88,0.2);">✅ Generative LLMs Succeed</span>
+                </div>
+                <p class="animate-in slide-body" style="--delay: 4" style="margin-top:20px;">
+                    We built a <strong>Generative AI pipeline</strong> that reads the raw string probabilistically and infers the structural intent with near human-level accuracy.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SLIDE 4 ======================== -->
+    <section class="slide" id="slide-4" role="region" aria-label="Architecture">
+        <div class="slide-bg bg-corporate"></div>
+        <div class="slide-content" style="text-align: center;">
+            <p class="animate-in section-label" style="--delay: 0">System Architecture</p>
+            <h2 class="animate-in slide-heading" style="--delay: 1">The <span class="gradient-text">AI Bridge</span></h2>
+            <p class="animate-in slide-body" style="--delay: 2" style="margin: 0 auto; max-width: 700px;">
+                Our frontend interacts with the <strong>Google Gemini 2.5 Flash API</strong> directly. By removing the backend server entirely, we achieve lower latency and maximum zero-state privacy.
+            </p>
+            <div class="guide-grid animate-in" style="--delay: 3">
+                <div class="guide-card glass-card" data-perma="P">
+                    <div class="guide-letter">1</div>
+                    <h3>Payload</h3>
+                    <ul><li>Raw unstructured text string is sent over REST to Google API.</li></ul>
+                </div>
+                <div class="guide-card glass-card" data-perma="E">
+                    <div class="guide-letter">2</div>
+                    <h3>Inference</h3>
+                    <ul><li>Gemini calculates semantic probabilities and restructures it.</li></ul>
+                </div>
+                <div class="guide-card glass-card" data-perma="R">
+                    <div class="guide-letter">3</div>
+                    <h3>DOM Mapping</h3>
+                    <ul><li>Client-side JS parses the AI output and dynamically renders DOM blocks.</li></ul>
+                </div>
+            </div>
+            <style>
+                #slide-4 .guide-grid { grid-template-columns: repeat(3, 1fr) !important; max-width: 1000px; margin: 50px auto 0 auto; gap: 30px; }
+                #slide-4 .guide-card { padding: 40px 30px; display: flex; flex-direction: column; justify-content: flex-start; align-items: center; }
+                #slide-4 .guide-letter { font-size: 60px; margin-bottom: 10px; }
+                #slide-4 .guide-card h3 { font-size: 22px; margin-bottom: 20px; }
+            </style>
+        </div>
+    </section>
+
+    <!-- ======================== SLIDE 5 ======================== -->
+    <section class="slide" id="slide-5" role="region" aria-label="Prompt Engineering">
+        <div class="slide-bg bg-warm-connect"></div>
+        <div class="slide-content perma-slide" style="flex-direction: column;">
+            <div class="perma-content" style="text-align: center; margin: 0 auto; max-width: 900px;">
+                <h2 class="animate-in slide-heading" style="--delay: 0">Prompt <span class="gradient-text-rose">Engineering</span></h2>
+                <p class="animate-in slide-body" style="--delay: 1">
+                    To prevent the AI from "hallucinating" or chatting conversationally, we use strict <strong>System Instructions</strong>.
+                </p>
+                <div class="flow-visual animate-in" style="--delay: 2; margin: 30px auto; background: rgba(0,0,0,0.5); padding: 20px; border-radius: 10px;">
+                    <code style="color: var(--pink); font-family: monospace; text-align: left; display: block; white-space: pre-wrap;">
+"You are a strict text-formatting engine. 
+Do NOT reply with ANY conversational text. 
+Analyze the input text and classify each block.
+Respond ONLY with a JSON array."
+                    </code>
+                </div>
+                <div class="corporate-apps animate-in" style="--delay: 3">
+                    <p>By forcing the LLM into a specific persona, we guarantee <strong>Zero-Shot Task Adherence</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SLIDE 6 ======================== -->
+    <section class="slide" id="slide-6" role="region" aria-label="Deterministic JSON">
+        <div class="slide-bg bg-leader"></div>
+        <div class="slide-content perma-slide">
+            <div class="perma-letter-block animate-in" style="--delay: 0">
+                <span class="big-letter letter-e" style="color: var(--mint);">{ }</span>
+            </div>
+            <div class="perma-content">
+                <h2 class="animate-in slide-heading" style="--delay: 1">Deterministic <span style="color: var(--mint);">JSON</span></h2>
+                <p class="animate-in slide-body" style="--delay: 2">
+                    Predictability is critical in software. An LLM's response is inherently probabilistic. If it returns standard markdown, rendering parsers can break on edge-cases.
+                </p>
+                <p class="animate-in slide-body" style="--delay: 3">
+                    We solved this via <strong>Structured Outputs</strong>. The Gemini model is strictly configured to `response_mime_type: "application/json"`.
+                </p>
+                <div class="corporate-apps animate-in" style="--delay: 4">
+                    <div class="app-items">
+                        <div class="app-item"><code>{ "type": "h1" }</code> : Top level Title</div>
+                        <div class="app-item"><code>{ "type": "p" }</code> : Formatted Paragraph</div>
+                        <div class="app-item"><code>{ "type": "mermaid" }</code> : System Architecture</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SLIDE 7 ======================== -->
+    <section class="slide" id="slide-7" role="region" aria-label="Noise Filtering">
+        <div class="slide-bg bg-warm"></div>
+        <div class="slide-content perma-slide" style="flex-direction: column;">
+            <div class="perma-content" style="text-align: center; max-width: 900px;">
+                <h2 class="animate-in slide-heading" style="--delay: 0">Context-Aware <span class="gradient-text-warm">Filtering</span></h2>
+                <p class="animate-in slide-body" style="--delay: 1">
+                    How the LLM handles complex Optical Character Recognition (OCR) garbage:
+                </p>
+                <div class="staircase-visual animate-in" style="--delay: 2" style="margin: 40px auto; justify-content: center; width: 80%;">
+                    <div class="stair stair-1" style="background: rgba(255,55,95,0.2);"><span>Stray text: "[page 4]"</span></div>
+                    <div class="stair stair-2" style="background: rgba(255,159,10,0.2);"><span>Line Break mid-sentence</span></div>
+                    <div class="stair stair-3"><span>Semantic Scanning</span></div>
+                    <div class="stair stair-4"><span>Probability Rejection</span></div>
+                    <div class="stair stair-5" style="font-size: 16px;"><span>Clean Merged Paragraph</span></div>
+                </div>
+                <p class="animate-in slide-body" style="--delay: 3">
+                    The model identifies that `[page 4]` holds no semantic relevance to the surrounding tokens, and autonomously excises it.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SLIDE 8 ======================== -->
+    <section class="slide" id="slide-8" role="region" aria-label="Auto Healing">
+        <div class="slide-bg bg-deep"></div>
+        <div class="slide-content perma-slide">
+            <div class="perma-letter-block animate-in" style="--delay: 0">
+                <span class="big-letter letter-m">🔄</span>
+            </div>
+            <div class="perma-content">
+                <h2 class="animate-in slide-heading" style="--delay: 1">Autoregressive <span class="gradient-text-gold">Self-Healing</span></h2>
+                <p class="animate-in slide-body" style="--delay: 2">
+                    Our platform detects processes and commands the AI to generate `Mermaid.js` diagram syntax. But what if the AI generates broken syntax with a missing parenthesis?
+                </p>
+                <div class="corporate-apps animate-in" style="--delay: 3">
+                    <h3>The Auto-Healing Loop:</h3>
+                    <div class="app-items">
+                        <div class="app-item" style="text-align: left;">1. JS fails to compile the syntax graph.</div>
+                        <div class="app-item" style="text-align: left;">2. Evaluator catches the explicit `Error Output`.</div>
+                        <div class="app-item" style="text-align: left;">3. Sends error back to AI: <i>"Fix this bug."</i></div>
+                        <div class="app-item" style="text-align: left;">4. AI parses error and successfully patches code.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SLIDE 9 ======================== -->
+    <section class="slide" id="slide-9" role="region" aria-label="Model Selection">
+        <div class="slide-bg bg-electric"></div>
+        <div class="slide-content" style="text-align: center;">
+            <p class="animate-in section-label" style="--delay: 0">Model Optimization</p>
+            <h2 class="animate-in slide-heading" style="--delay: 1">Why <span class="gradient-text-electric">Gemini 2.5 Flash?</span></h2>
+            <p class="animate-in slide-body" style="--delay: 2" style="margin: 0 auto; margin-bottom: 40px; max-width: 700px;">
+                Not all AI models are suited for synchronous production applications.
+            </p>
+            <div class="three-columns animate-in" style="--delay: 3; max-width: 800px; margin: 0 auto;">
+                <div class="level-card glass-card">
+                    <div class="level-icon">⚡</div>
+                    <h3>Low Latency</h3>
+                    <ul>
+                        <li>Generates JSON nodes with massive Time-To-First-Token efficiency.</li>
+                    </ul>
+                </div>
+                <div class="level-card glass-card" style="visibility: hidden;"></div>
+                <div class="level-card glass-card">
+                    <div class="level-icon">🧠</div>
+                    <h3>Context Window</h3>
+                    <ul>
+                        <li>The 1-Million token context allows processing of massive 30-page documents seamlessly.</li>
+                    </ul>
+                </div>
+            </div>
+            <style>
+                #slide-9 .three-columns { grid-template-columns: repeat(2, 1fr) !important; max-width: 600px; }
+                #slide-9 .glass-card:nth-child(2) { display: none; }
+            </style>
+        </div>
+    </section>
+
+    <!-- ======================== SLIDE 10 ======================== -->
+    <section class="slide" id="slide-10" role="region" aria-label="Human loop">
+        <div class="slide-bg bg-subtle-geo"></div>
+        <div class="slide-content perma-slide" style="flex-direction: column;">
+            <div class="perma-content" style="text-align: center; margin: 0 auto; max-width: 900px;">
+                <h2 class="animate-in slide-heading" style="--delay: 0">Human-In-The-Loop <span class="gradient-text-rose">UI</span></h2>
+                <p class="animate-in slide-body" style="--delay: 1">
+                    AI isn't perfect. We designed the interface to be an AI-Collaborator rather than fully autonomous.
+                </p>
+                <div class="flow-visual animate-in" style="--delay: 2; margin: 30px auto;">
+                    <div class="flow-chars" style="justify-content: center;">
+                        <div class="flow-char-item" style="font-size: 18px; line-height: 1.4;">Paste Raw Data<br><small>(Human)</small></div>
+                        <div class="flow-char-item" style="font-size: 18px; line-height: 1.4;">Clean Document<br><small>(AI Output)</small></div>
+                        <div class="flow-char-item" style="font-size: 18px; line-height: 1.4;">Tweak Live HTML<br><small>(Human Review)</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SLIDE 11 ======================== -->
+    <section class="slide" id="slide-11" role="region" aria-label="Conclusion">
+        <div class="slide-bg bg-sunrise">
+            <canvas id="confetti-canvas"></canvas>
+        </div>
+        <div class="slide-content title-slide">
+            <h2 class="animate-in hero-title conclusion-title" style="--delay: 1">
+                Conclusion
+            </h2>
+            <div class="animate-in" style="--delay: 2">
+                <p style="text-align: center; line-height: 1.6; margin: 0 auto 40px auto; max-width: 800px; color: rgba(255,255,255,0.85); font-size: clamp(16px, 1.8vw, 24px);">
+                    By bridging complex Generative AI inference with practical web engineering, we have transformed an unpredictable NLP clustering problem into a fast, deterministic tool.
+                    <br><br>
+                    <span style="color: var(--gold); font-size: 110%;">Welcome to the era of Semantic UI Generation.</span>
+                </p>
+            </div>
+            
+            <div class="takeaways animate-in" style="--delay: 3" style="text-align: center; margin-bottom: 40px;">
+                <div class="takeaway-item" style="text-align: center;">🌐 Live Inference Engine at:</div>
+                <div class="takeaway-item" style="text-align: center; font-weight: bold; font-size: 26px;">
+                    <a href="https://smart-formatter.vercel.app" target="_blank" style="color: var(--gold); text-decoration: none; border-bottom: 2px solid var(--gold);">smart-formatter.vercel.app</a>
+                </div>
+            </div>
+
+            <div class="animate-in credits-block conclusion-credits" style="--delay: 5">
+                <div class="credits-row">
+                    <div class="credit-item">
+                        <span class="credit-name">Vinay pratap singh</span>
+                    </div>
+                    <div class="credit-item">
+                        <span class="credit-name">Naman Sharma</span>
+                    </div>
+                    <div class="credit-item">
+                        <span class="credit-name">Raghav Bansal</span>
+                    </div>
+                    <div class="credit-item">
+                        <span class="credit-name">Aniket Sharma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
